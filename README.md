@@ -37,7 +37,7 @@ An AI-powered study assistant that generates summaries, bullet points, and quizz
 ### Setup
 
 **1. Clone the repository**
-- git clone https://github.com/yourusername/study-snapshot.git
+- git clone https://github.com/mehersaqib931/study-snapshopt-project3-panaversity-AI-101.git
 - cd study-snapshot
 ###  Create a virtual environment
 ```bash
